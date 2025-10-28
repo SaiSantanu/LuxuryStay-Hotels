@@ -40,8 +40,8 @@
 <!-- Navbar -->
 <nav class="bg-white shadow-md py-4 px-8 flex justify-between items-center fixed w-full z-10">
     <div class="flex items-center space-x-2">
-        <img src="images/logo.png" alt="Hotel Logo" class="w-10 h-10">
-        <span class="text-2xl font-bold text-yellow-600">LuxuryStay Hotels</span>
+        <img src="assets/Image_and_Video/logo.png" alt="Hotel Logo" class="w-10 h-10">
+        <span class="text-2xl font-bold text-black-600">LuxuryStay Hotels</span>
     </div>
     <div class="flex items-center space-x-6">
         <a href="customerDashboard.jsp" class="text-gray-600 hover:text-yellow-600 font-semibold">Dashboard</a>
